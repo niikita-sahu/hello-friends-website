@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Friends!</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0c29;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .box {
+      text-align: center;
+      padding: 60px 40px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 24px;
+      max-width: 620px;
+      width: 90%;
+    }
+    h1 { font-size: 56px; color: #fff; margin-bottom: 14px; }
+    h1 span { color: #e94560; }
+    .sub { font-size: 18px; color: #aaa; margin-bottom: 30px; }
+    .badges { margin-bottom: 30px; }
+    .badge {
+      display: inline-block;
+      background: #e94560;
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 14px;
+      margin: 4px;
+    }
+    .info {
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      padding: 24px;
+      color: #ccc;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+    .info strong { color: #e94560; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Hello <span>Friends!</span></h1>
+    <p class="sub">Deployed on Kubernetes via Jenkins CI/CD</p>
+    <div class="badges">
+      <span class="badge">Kubernetes</span>
+      <span class="badge">Docker</span>
+      <span class="badge">Jenkins</span>
+      <span class="badge">GitHub</span>
+    </div>
+    <div class="info">
+      This website is containerized using <strong>Docker</strong>,<br>
+      pushed to <strong>Docker Hub</strong> and deployed automatically<br>
+      on <strong>Kubernetes</strong> using a Jenkins CI/CD pipeline.
+    </div>
+  </div>
+</body>
+</html>
